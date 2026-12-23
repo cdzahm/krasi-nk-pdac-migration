@@ -3,7 +3,7 @@
 Code for the 3D NK-cell migration and morphology analysis in
 
 > Dodhiawala PB, Zahm CD, et al. Inhibition of the KRAS oncoprotein sensitizes
-> pancreatic cancer to NK cell immunotherapy. *Cancer Cell* (submitted).
+> pancreatic cancer to NK cell immunotherapy.
 
 It takes time-lapse multiphoton stacks of NK cells migrating in collagen,
 with or without pancreatic tumor cells, and produces the per-cell measures,
